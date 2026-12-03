@@ -1,13 +1,118 @@
 <!doctype html>
-<html lang="en">
+<html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>261203-my-page2</title>
+    <meta name="theme-color" content="#f7f4eb" />
+    <meta name="description" content="수학교사이자 수학교육 연구자 [이름]의 교육 철학, 연구 관심사, 프로젝트를 소개합니다." />
+    <title>[이름] | 수학교육 연구자</title>
   </head>
   <body>
-    <div id="app"></div>
+    <a class="skip-link" href="#main">본문으로 이동</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="identity" href="#main"><span class="mark" aria-hidden="true">∑</span> [이름]</a>
+        <nav aria-label="주 메뉴">
+          <a href="#story">나의 이야기</a>
+          <a href="#research">연구</a>
+          <a href="#projects">프로젝트</a>
+          <a href="#contact">연락처</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title"><span>수학교사,</span> <span>수학교육 연구자</span></h1>
+          <p class="hero-statement">교실에서 질문하고, 연구로 가능성을 넓히는 수학교사</p>
+        </div>
+
+        <div class="avatar-stage">
+          <img class="avatar" src="/src/assets/educator-avatar.webp" width="1199" height="1312" alt="노트에 수학 아이디어를 적는 가상의 2D 아바타" fetchpriority="high" />
+          <a class="speech speech-teaching" href="#story">학생의 생각에서<br />출발하는 수학 수업</a>
+          <a class="speech speech-research" href="#research">수학교육과<br />교사교육 연구</a>
+          <a class="speech speech-thinking" href="#student-thinking">학생의 수학적<br />사고 탐구</a>
+          <a class="speech speech-digital" href="#digital-tools">AI와 디지털 도구를<br />활용한 수업</a>
+        </div>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#story">나의 이야기</a>
+          <a class="button secondary" href="#research">연구 및 프로젝트</a>
+        </div>
+      </section>
+
+      <section id="story" class="section shell" aria-labelledby="story-title">
+        <div class="section-heading">
+          <h2 id="story-title">나의 교육 철학</h2>
+          <p class="intro">학생의 풀이와 질문에서 수업의 실마리를 찾습니다. 교실에서 발견한 궁금증을 연구로 이어가며, 수학을 배우는 새로운 방법을 탐구합니다.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <span class="symbol" aria-hidden="true">∴</span>
+            <h3>학생의 생각에서 출발하는 수업</h3>
+            <p>학생이 어떻게 생각했는지 듣고, 서로 다른 풀이를 다음 질문의 출발점으로 삼습니다.</p>
+          </article>
+          <article class="card">
+            <span class="symbol" aria-hidden="true">△</span>
+            <h3>탐구와 대화를 통한 수학 학습</h3>
+            <p>추측을 세우고 근거를 설명하며, 대화를 통해 자신의 생각을 다시 살펴보는 수업을 지향합니다.</p>
+          </article>
+          <article class="card">
+            <span class="symbol" aria-hidden="true">ƒ</span>
+            <h3>기술을 활용한 배움의 확장</h3>
+            <p>디지털 도구로 수학적 관계를 시각화하고, 조건을 바꿔 보며 새로운 질문을 찾습니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="research" class="section shell" aria-labelledby="research-title">
+        <div class="section-heading">
+          <h2 id="research-title">주요 연구 관심사</h2>
+        </div>
+        <dl class="research-list">
+          <div><dt>수학교육과 교사교육</dt><dd>교사는 학생의 다양한 풀이를 어떻게 해석하고 수업에 활용할 수 있을까요?</dd></div>
+          <div id="digital-tools"><dt>AI와 디지털 도구를 활용한 수학 수업</dt><dd>디지털 도구는 학생이 추측을 세우고 검토하는 과정에 어떤 도움을 줄 수 있을까요?</dd></div>
+          <div id="student-thinking"><dt>학생의 수학적 사고와 학습 과정</dt><dd>학생의 설명과 표현은 수학 개념을 이해해 가는 과정에서 어떻게 달라질까요?</dd></div>
+        </dl>
+      </section>
+
+      <section id="projects" class="section shell" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <h2 id="projects-title">수업 및 연구 프로젝트</h2>
+        </div>
+        <div class="cards">
+          <!-- 실제 URL을 추가할 때 각 a 요소에 href를 지정하세요. -->
+          <article class="card project">
+            <h3>[첫 번째 프로젝트 제목]</h3>
+            <p>[프로젝트의 목적과 주요 활동을 입력하세요.]</p>
+            <a class="detail-link">[관련 링크]</a>
+          </article>
+          <article class="card project">
+            <h3>[두 번째 프로젝트 제목]</h3>
+            <p>[프로젝트의 목적과 주요 활동을 입력하세요.]</p>
+            <a class="detail-link">[관련 링크]</a>
+          </article>
+          <article class="card project">
+            <h3>[세 번째 프로젝트 제목]</h3>
+            <p>[프로젝트의 목적과 주요 활동을 입력하세요.]</p>
+            <a class="detail-link">[관련 링크]</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section shell" aria-labelledby="contact-title">
+        <div class="contact-panel">
+          <h2 id="contact-title">연락처</h2>
+          <dl>
+            <!-- 이메일은 mailto: 주소를, 관련 사이트는 실제 URL을 href에 지정하세요. -->
+            <div><dt>이메일</dt><dd><a class="detail-link">[이메일 주소]</a></dd></div>
+            <div><dt>관련 사이트</dt><dd><a class="detail-link">[사이트 이름 및 링크]</a></dd></div>
+          </dl>
+        </div>
+      </section>
+    </main>
+    <footer class="shell site-footer"><a href="#main">맨 위로</a></footer>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

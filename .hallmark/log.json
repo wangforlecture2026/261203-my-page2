@@ -1,0 +1,64 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Long Document",
+  "theme": "Hum",
+  "axes": [
+   "light",
+   "rounded-sans",
+   "chromatic-yellow"
+  ],
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "mast",
+  "imagery": "original 2D avatar",
+  "photos": [],
+  "entry": "role and teaching statement",
+  "fingerprint": "Hum-avatar",
+  "sections": [
+   "hero",
+   "philosophy",
+   "research",
+   "projects",
+   "contact",
+   "footer"
+  ],
+  "signature": "educator surrounded by four speech bubbles",
+  "waived": [],
+  "prompt": "Place a fictional 2D avatar in the center with activities floating around it",
+  "date": "2026-12-03"
+ },
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Long Document",
+  "theme": "Hum",
+  "axes": [
+   "light",
+   "rounded-sans",
+   "chromatic-yellow"
+  ],
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "mast",
+  "imagery": "existing plot on layered graph paper",
+  "photos": [],
+  "entry": "role and teaching statement",
+  "fingerprint": "Hum-15b188",
+  "sections": [
+   "hero",
+   "philosophy",
+   "research",
+   "projects",
+   "contact",
+   "footer"
+  ],
+  "signature": "sine curve on layered graph paper",
+  "waived": [],
+  "prompt": "Hum theme, readable text, role visible at first glance",
+  "date": "2026-12-03"
+ }
+]
